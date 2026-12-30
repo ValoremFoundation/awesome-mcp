@@ -8392,6 +8392,8 @@ categories:
             description: "Reports proxy pool health and starts approved proxy checks"
   - name: E-Commerce
     repos:
+      - url: https://github.com/ValoremFoundation/agentnet
+        description: "Searches business services and drafts sourcing requests locally"
       - url: https://github.com/IRL-MCPs/print-drop-mcp
         description: "Prints and ships menus, flyers, posters, and cards"
       - url: https://github.com/IRL-MCPs/florist-drop-mcp
